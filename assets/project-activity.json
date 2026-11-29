@@ -3,13 +3,13 @@
   "current_focus": [
     {
       "name": "horion",
-      "value": 50,
+      "value": 69,
       "detail": "27 Nov 2026",
       "private": false
     },
     {
       "name": "tucholsky-der-graben",
-      "value": 16,
+      "value": 14,
       "detail": "25 Nov 2026",
       "private": true
     },
@@ -20,9 +20,9 @@
       "private": false
     },
     {
-      "name": "bierpinsel-video",
+      "name": "readova",
       "value": 2,
-      "detail": "16 Nov 2026",
+      "detail": "27 Nov 2026",
       "private": true
     }
   ],
