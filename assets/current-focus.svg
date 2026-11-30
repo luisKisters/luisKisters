@@ -34,7 +34,7 @@
 
     <text x="24" y="92" class="rank">01</text>
     <text x="58" y="92" class="repo">horion</text>
-    <text x="536" y="92" text-anchor="end" class="value">69 pushes</text>
+    <text x="536" y="92" text-anchor="end" class="value">71 pushes</text>
     <rect x="58" y="102" width="180" height="4" rx="2" class="track" />
     <rect x="58" y="102" width="180" height="4" rx="2" class="bar" />
     <text x="536" y="107" text-anchor="end" class="detail">27 Nov 2026</text>
@@ -42,19 +42,19 @@
     <text x="58" y="140" class="repo">tucholsky-der-graben</text>
     <text x="536" y="140" text-anchor="end" class="value">14 pushes</text>
     <rect x="58" y="150" width="180" height="4" rx="2" class="track" />
-    <rect x="58" y="150" width="37" height="4" rx="2" class="bar" />
+    <rect x="58" y="150" width="35" height="4" rx="2" class="bar" />
     <text x="536" y="155" text-anchor="end" class="detail">25 Nov 2026 · private</text>
     <text x="24" y="188" class="rank">03</text>
-    <text x="58" y="188" class="repo">skills</text>
-    <text x="536" y="188" text-anchor="end" class="value">3 pushes</text>
+    <text x="58" y="188" class="repo">readova</text>
+    <text x="536" y="188" text-anchor="end" class="value">7 pushes</text>
     <rect x="58" y="198" width="180" height="4" rx="2" class="track" />
-    <rect x="58" y="198" width="10" height="4" rx="2" class="bar" />
-    <text x="536" y="203" text-anchor="end" class="detail">26 Nov 2026</text>
+    <rect x="58" y="198" width="18" height="4" rx="2" class="bar" />
+    <text x="536" y="203" text-anchor="end" class="detail">27 Nov 2026 · private</text>
     <text x="24" y="236" class="rank">04</text>
-    <text x="58" y="236" class="repo">readova</text>
-    <text x="536" y="236" text-anchor="end" class="value">2 pushes</text>
+    <text x="58" y="236" class="repo">skills</text>
+    <text x="536" y="236" text-anchor="end" class="value">3 pushes</text>
     <rect x="58" y="246" width="180" height="4" rx="2" class="track" />
     <rect x="58" y="246" width="10" height="4" rx="2" class="bar" />
-    <text x="536" y="251" text-anchor="end" class="detail">27 Nov 2026 · private</text>
+    <text x="536" y="251" text-anchor="end" class="detail">26 Nov 2026</text>
   
 </svg>

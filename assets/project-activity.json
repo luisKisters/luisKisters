@@ -3,7 +3,7 @@
   "current_focus": [
     {
       "name": "horion",
-      "value": 69,
+      "value": 71,
       "detail": "27 Nov 2026",
       "private": false
     },
@@ -14,16 +14,16 @@
       "private": true
     },
     {
+      "name": "readova",
+      "value": 7,
+      "detail": "27 Nov 2026",
+      "private": true
+    },
+    {
       "name": "skills",
       "value": 3,
       "detail": "26 Nov 2026",
       "private": false
-    },
-    {
-      "name": "readova",
-      "value": 2,
-      "detail": "27 Nov 2026",
-      "private": true
     }
   ],
   "most_built": [
