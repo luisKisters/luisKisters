@@ -3,13 +3,13 @@
   "current_focus": [
     {
       "name": "horion",
-      "value": 62,
-      "detail": "27 Nov 2026",
+      "value": 60,
+      "detail": "6 Dec 2026",
       "private": false
     },
     {
       "name": "tucholsky-der-graben",
-      "value": 14,
+      "value": 13,
       "detail": "25 Nov 2026",
       "private": true
     },
@@ -21,15 +21,15 @@
     },
     {
       "name": "skills",
-      "value": 5,
+      "value": 6,
       "detail": "4 Dec 2026",
       "private": false
     },
     {
-      "name": "school",
-      "value": 1,
-      "detail": "4 Dec 2026",
-      "private": true
+      "name": "ai-text-marker",
+      "value": 3,
+      "detail": "6 Dec 2026",
+      "private": false
     }
   ],
   "most_built": [
@@ -47,8 +47,8 @@
     },
     {
       "name": "horion",
-      "value": 201,
-      "detail": "27 Nov 2026",
+      "value": 220,
+      "detail": "6 Dec 2026",
       "private": false
     },
     {
@@ -65,9 +65,9 @@
     }
   ],
   "contributions": {
-    "total": 3649,
-    "commits": 854,
-    "pull_requests": 114,
-    "issues": 13
+    "total": 3679,
+    "commits": 881,
+    "pull_requests": 119,
+    "issues": 17
   }
 }
