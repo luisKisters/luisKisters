@@ -3,15 +3,9 @@
   "current_focus": [
     {
       "name": "horion",
-      "value": 59,
-      "detail": "6 Dec 2026",
+      "value": 46,
+      "detail": "8 Dec 2026",
       "private": false
-    },
-    {
-      "name": "tucholsky-der-graben",
-      "value": 13,
-      "detail": "25 Nov 2026",
-      "private": true
     },
     {
       "name": "readova",
@@ -22,8 +16,14 @@
     {
       "name": "skills",
       "value": 6,
-      "detail": "4 Dec 2026",
+      "detail": "8 Dec 2026",
       "private": false
+    },
+    {
+      "name": "tucholsky-der-graben",
+      "value": 5,
+      "detail": "25 Nov 2026",
+      "private": true
     },
     {
       "name": "ai-text-marker",
@@ -47,8 +47,8 @@
     },
     {
       "name": "horion",
-      "value": 220,
-      "detail": "6 Dec 2026",
+      "value": 247,
+      "detail": "8 Dec 2026",
       "private": false
     },
     {
@@ -65,9 +65,9 @@
     }
   ],
   "contributions": {
-    "total": 3675,
-    "commits": 881,
-    "pull_requests": 119,
-    "issues": 17
+    "total": 3713,
+    "commits": 909,
+    "pull_requests": 127,
+    "issues": 18
   }
 }
