@@ -8,27 +8,27 @@
       "private": false
     },
     {
-      "name": "ai-text-marker",
-      "value": 4,
-      "detail": "6 Dec 2026",
-      "private": false
-    },
-    {
       "name": "school",
-      "value": 3,
-      "detail": "10 Dec 2026",
+      "value": 9,
+      "detail": "11 Dec 2026",
       "private": true
     },
     {
       "name": "readova",
-      "value": 3,
-      "detail": "9 Dec 2026",
+      "value": 4,
+      "detail": "10 Dec 2026",
       "private": true
     },
     {
       "name": "skills",
       "value": 1,
       "detail": "8 Dec 2026",
+      "private": false
+    },
+    {
+      "name": "learning-pytorch",
+      "value": 1,
+      "detail": "7 Dec 2026",
       "private": false
     }
   ],
@@ -65,7 +65,7 @@
     }
   ],
   "contributions": {
-    "total": 3780,
+    "total": 3778,
     "commits": 933,
     "pull_requests": 154,
     "issues": 20
