@@ -3,26 +3,14 @@
   "current_focus": [
     {
       "name": "horion",
-      "value": 28,
-      "detail": "10 Dec 2026",
+      "value": 38,
+      "detail": "23 Dec 2026",
       "private": false
-    },
-    {
-      "name": "school",
-      "value": 18,
-      "detail": "11 Dec 2026",
-      "private": true
     },
     {
       "name": "slopout",
       "value": 5,
       "detail": "22 Dec 2026",
-      "private": true
-    },
-    {
-      "name": "readova",
-      "value": 4,
-      "detail": "10 Dec 2026",
       "private": true
     },
     {
@@ -65,9 +53,9 @@
     }
   ],
   "contributions": {
-    "total": 3752,
+    "total": 3819,
     "commits": 925,
-    "pull_requests": 157,
+    "pull_requests": 224,
     "issues": 21
   }
 }
