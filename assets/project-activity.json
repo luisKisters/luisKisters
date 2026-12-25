@@ -3,20 +3,8 @@
   "current_focus": [
     {
       "name": "horion",
-      "value": 38,
+      "value": 68,
       "detail": "23 Dec 2026",
-      "private": false
-    },
-    {
-      "name": "slopout",
-      "value": 5,
-      "detail": "22 Dec 2026",
-      "private": true
-    },
-    {
-      "name": "slopout-evals",
-      "value": 1,
-      "detail": "22 Dec 2026",
       "private": false
     }
   ],
@@ -53,9 +41,9 @@
     }
   ],
   "contributions": {
-    "total": 3819,
+    "total": 3861,
     "commits": 925,
-    "pull_requests": 224,
+    "pull_requests": 251,
     "issues": 21
   }
 }
