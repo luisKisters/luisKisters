@@ -6,6 +6,30 @@
       "value": 68,
       "detail": "23 Dec 2026",
       "private": false
+    },
+    {
+      "name": "readova",
+      "value": 10,
+      "detail": "25 Dec 2026",
+      "private": true
+    },
+    {
+      "name": "notetakr",
+      "value": 8,
+      "detail": "25 Dec 2026",
+      "private": true
+    },
+    {
+      "name": "summario",
+      "value": 5,
+      "detail": "25 Dec 2026",
+      "private": true
+    },
+    {
+      "name": "theater-trainer",
+      "value": 4,
+      "detail": "25 Dec 2026",
+      "private": false
     }
   ],
   "most_built": [
@@ -41,9 +65,9 @@
     }
   ],
   "contributions": {
-    "total": 3861,
+    "total": 3873,
     "commits": 925,
-    "pull_requests": 251,
+    "pull_requests": 255,
     "issues": 21
   }
 }
