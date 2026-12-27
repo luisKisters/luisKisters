@@ -3,9 +3,15 @@
   "current_focus": [
     {
       "name": "horion",
-      "value": 68,
+      "value": 59,
       "detail": "23 Dec 2026",
       "private": false
+    },
+    {
+      "name": "notetakr",
+      "value": 11,
+      "detail": "25 Dec 2026",
+      "private": true
     },
     {
       "name": "readova",
@@ -14,20 +20,14 @@
       "private": true
     },
     {
-      "name": "notetakr",
-      "value": 8,
-      "detail": "25 Dec 2026",
-      "private": true
-    },
-    {
       "name": "summario",
-      "value": 5,
+      "value": 6,
       "detail": "25 Dec 2026",
       "private": true
     },
     {
       "name": "theater-trainer",
-      "value": 4,
+      "value": 5,
       "detail": "25 Dec 2026",
       "private": false
     }
@@ -65,9 +65,9 @@
     }
   ],
   "contributions": {
-    "total": 3873,
+    "total": 3882,
     "commits": 925,
-    "pull_requests": 255,
+    "pull_requests": 259,
     "issues": 21
   }
 }
