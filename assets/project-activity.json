@@ -3,7 +3,7 @@
   "current_focus": [
     {
       "name": "horion",
-      "value": 59,
+      "value": 19,
       "detail": "23 Dec 2026",
       "private": false
     },
@@ -21,14 +21,14 @@
     },
     {
       "name": "summario",
-      "value": 6,
-      "detail": "25 Dec 2026",
+      "value": 9,
+      "detail": "27 Dec 2026",
       "private": true
     },
     {
       "name": "theater-trainer",
-      "value": 5,
-      "detail": "25 Dec 2026",
+      "value": 6,
+      "detail": "27 Dec 2026",
       "private": false
     }
   ],
@@ -41,8 +41,8 @@
     },
     {
       "name": "summario",
-      "value": 351,
-      "detail": "12 Nov 2026",
+      "value": 353,
+      "detail": "27 Dec 2026",
       "private": true
     },
     {
@@ -52,22 +52,22 @@
       "private": false
     },
     {
-      "name": "writr",
-      "value": 84,
-      "detail": "25 Sep 2026",
+      "name": "bleedout",
+      "value": 142,
+      "detail": "27 Dec 2026",
       "private": true
     },
     {
       "name": "bahnhofjaeger",
-      "value": 84,
-      "detail": "3 Nov 2026",
+      "value": 95,
+      "detail": "27 Dec 2026",
       "private": false
     }
   ],
   "contributions": {
-    "total": 3882,
-    "commits": 925,
-    "pull_requests": 259,
+    "total": 4053,
+    "commits": 938,
+    "pull_requests": 265,
     "issues": 21
   }
 }
