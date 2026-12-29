@@ -2,10 +2,16 @@
   "scope": "public + private",
   "current_focus": [
     {
-      "name": "horion",
-      "value": 19,
-      "detail": "23 Dec 2026",
-      "private": false
+      "name": "bleedout",
+      "value": 18,
+      "detail": "27 Dec 2026",
+      "private": true
+    },
+    {
+      "name": "summario",
+      "value": 16,
+      "detail": "27 Dec 2026",
+      "private": true
     },
     {
       "name": "notetakr",
@@ -17,12 +23,6 @@
       "name": "readova",
       "value": 10,
       "detail": "25 Dec 2026",
-      "private": true
-    },
-    {
-      "name": "summario",
-      "value": 9,
-      "detail": "27 Dec 2026",
       "private": true
     },
     {
